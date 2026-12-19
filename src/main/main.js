@@ -1388,7 +1388,7 @@ function resolveRepositorySlug() {
     }
   }
 
-  return ['alanchan20121201-prog', 'nanotimer'];
+  return ['alanchan-io', 'nanotimer'];
 }
 
 const [UPDATE_OWNER, UPDATE_REPO] = resolveRepositorySlug();

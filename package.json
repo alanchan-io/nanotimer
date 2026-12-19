@@ -71,7 +71,7 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "alanchan20121201-prog",
+        "owner": "alanchan-io",
         "repo": "nanotimer",
         "releaseType": "release"
       }
@@ -102,10 +102,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/alanchan20121201-prog/nanotimer.git"
+    "url": "https://github.com/alanchan-io/nanotimer.git"
   },
-  "homepage": "https://github.com/alanchan20121201-prog/nanotimer",
+  "homepage": "https://github.com/alanchan-io/nanotimer",
   "bugs": {
-    "url": "https://github.com/alanchan20121201-prog/nanotimer/issues"
+    "url": "https://github.com/alanchan-io/nanotimer/issues"
   }
 }
